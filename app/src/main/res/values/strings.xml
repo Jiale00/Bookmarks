@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">书签</string>
+
+    <!-- 导航 -->
+    <string name="nav_bookmarks">书签</string>
+    <string name="nav_folders">文件夹</string>
+    <string name="nav_tags">标签</string>
+    <string name="nav_settings">设置</string>
+
+    <!-- 书签列表 -->
+    <string name="bookmarks_title">我的书签</string>
+    <string name="bookmark_search_placeholder">搜索标题、网址、备注或标签</string>
+    <string name="bookmark_add">添加书签</string>
+    <string name="bookmark_edit">编辑书签</string>
+    <string name="bookmark_delete">删除</string>
+    <string name="bookmark_delete_confirm">确定删除这个书签吗？</string>
+    <string name="bookmark_empty_title">还没有书签</string>
+    <string name="bookmark_empty_subtitle">点击右下角的 + 添加第一个书签</string>
+    <string name="bookmark_no_result">没有找到匹配的书签</string>
+    <string name="bookmark_open">打开链接</string>
+    <string name="bookmark_copy_link">复制链接</string>
+    <string name="bookmark_share">分享</string>
+    <string name="bookmark_favorite">收藏</string>
+    <string name="bookmark_unfavorite">取消收藏</string>
+    <string name="bookmark_copied">链接已复制</string>
+    <string name="bookmark_saved">已保存</string>
+    <string name="bookmark_deleted">已删除</string>
+
+    <!-- 编辑页 -->
+    <string name="edit_title_label">标题</string>
+    <string name="edit_title_placeholder">书签标题</string>
+    <string name="edit_url_label">网址</string>
+    <string name="edit_url_placeholder">https://example.com</string>
+    <string name="edit_note_label">备注</string>
+    <string name="edit_note_placeholder">可选</string>
+    <string name="edit_favorite">标记为收藏</string>
+    <string name="edit_save">保存</string>
+    <string name="edit_cancel">取消</string>
+    <string name="error_title_required">标题不能为空</string>
+    <string name="error_url_required">网址不能为空</string>
+    <string name="error_url_invalid">网址格式不正确</string>
+    <string name="error_duplicate_url">该网址已存在</string>
+
+    <!-- 通用 -->
+    <string name="action_ok">确定</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_retry">重试</string>
+    <string name="coming_soon">即将推出</string>
+</resources>
